@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Mi almacén</title>
+  </head>
+  <body onload="Main()">
+    <header>
+      <div class="title"><h1>Mi almacén</h1></div>
+    </header>
+
+    <section class="main-section">
+      <div>
+        <section class="new-product-section">
+          <p class="welcome-text">
+            Bienvenido a su almacén. Consulte sus productos o agregue nuevos.
+          </p>
+          <details>
+            <summary>Agregar un producto nuevo</summary>
+            <div class="new-product-container">
+              <form id="add-product-form">
+                <div class="input-wrapper">
+                  <label for="name-input">Nombre</label>
+                  <input type="text" id="name-input" />
+                </div>
+                <div class="input-wrapper">
+                  <label for="price-input">Precio</label>
+                  <input type="text" id="price-input" />
+                </div>
+                <div class="input-wrapper">
+                  <label for="stock-input">Cantidad</label>
+                  <input type="number" id="stock-input" />
+                </div>
+                <!--<div class="input-wrapper">
+                  <label for="category-input">Categoría</label>
+                  <input type="text" id="category-input" />
+                </div>-->
+                <div class="input-wrapper">
+                  <select id="category-input">
+                    <option value="">Selecciona una categoría</option>
+                  </select>
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="url-input">URL de la imagen</label>
+                  <input type="url" id="url-input" />
+                </div>
+
+                <div class="input-wrapper">
+                  <input
+                    type="submit"
+                    value="Agregar producto"
+                    class="add-button"
+                    id="add-product"
+                  />
+                </div>
+              </form>
+            </div>
+          </details>
+        </section>
+
+        <h2 class="products-text">Sus productos</h2>
+
+        <section id="products-cards"></section>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <p>Puter Inc. © 2026. Todos los derechos reservados.</p>
+        <a href="#">Ir arriba</a>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
